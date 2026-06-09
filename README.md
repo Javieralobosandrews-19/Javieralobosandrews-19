@@ -1,16 +1,40 @@
-## Hi there 👋
+# Olá! Eu sou Javiera Lobos 👋
 
-<!--
-**Javieralobosandrews-19/Javieralobosandrews-19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Data Analyst em transição de carreira para a área de Dados.
 
-Here are some ideas to get you started:
+Sou nutricionista de formação e atualmente desenvolvo minha carreira em Análise de Dados, utilizando Python, SQL, Tableau e técnicas de análise exploratória para transformar dados em insights que apoiem a tomada de decisão.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+* Python
+* SQL
+* Pandas
+* NumPy
+* Tableau
+* Matplotlib
+* Seaborn
+* Git & GitHub
+* Jupyter Notebook
+
+## Competências
+
+* Data Cleaning
+* Análise Exploratória de Dados (EDA)
+* Visualização de Dados
+* Testes A/B
+* KPIs
+* Data Storytelling
+
+## Projetos em Destaque
+
+📊 Video Game Sales Analysis
+
+☕ Los Angeles Restaurant Market Analysis
+
+📈 User Behavior & A/B Testing Analysis
+
+## Contato
+
+📧 [javiera.lobosandrews@gmail.com](mailto:javiera.lobosandrews@gmail.com)
+
+💼 LinkedIn: https://www.linkedin.com/in/javieralobosandrews
