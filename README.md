@@ -1,20 +1,26 @@
 # Olá! Eu sou Javiera Lobos 👋
 
-Junior Data Analyst em transição de carreira para a área de Dados.
+### Analista de Dados | SQL • Python • Excel • Tableau
 
-Sou nutricionista de formação e atualmente desenvolvo minha carreira em Análise de Dados, utilizando Python, SQL, Tableau e técnicas de análise exploratória para transformar dados em insights que apoiem a tomada de decisão.
+Sou Analista de Dados com 8 anos de experiência profissional em gestão e operações, atuando com indicadores, controle de custos, processos e suporte à tomada de decisão.
 
-## Tecnologias
+Atualmente, desenvolvo projetos de análise de dados utilizando **SQL, Python, Excel e Tableau**, transformando dados em insights acionáveis para apoiar decisões de negócio.
 
-* Python
-* SQL
-* Pandas
-* NumPy
-* Tableau
-* Matplotlib
-* Seaborn
-* Git & GitHub
-* Jupyter Notebook
+Minha experiência une visão de negócio, análise de KPIs e capacidade técnica para explorar dados, identificar oportunidades e comunicar resultados de forma clara.
+
+## 🛠️ Tecnologias e Ferramentas
+
+- SQL
+- Python
+- Pandas
+- NumPy
+- Excel / Google Sheets
+- Tableau
+- Power BI
+- Matplotlib
+- Seaborn
+- Git & GitHub
+- Jupyter Notebook
 
 ## Competências
 
